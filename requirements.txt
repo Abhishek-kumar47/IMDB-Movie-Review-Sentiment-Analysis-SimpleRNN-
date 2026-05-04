@@ -1,0 +1,10 @@
+pandas 
+numpy 
+tensorboard
+scikeras
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+tensorflow
